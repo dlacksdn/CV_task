@@ -1,0 +1,5 @@
+# 실행 확인한 버전
+opencv-python-headless==5.1.0.95
+numpy==2.2.6
+matplotlib==3.10.9
+scikit-image==0.25.2  # get_inputs.py 에서 예제 영상을 꺼낼 때만 사용

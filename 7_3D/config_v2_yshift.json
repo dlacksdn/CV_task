@@ -1,0 +1,70 @@
+{
+  "name": "my_stereo_v2_yshift",
+  "banner": "",
+  "left": "inputs/my_photos_v2/스테레오2.jpg",
+  "right": "inputs/my_photos_v2/스테레오1.jpg",
+  "scale": 0.25,
+  "baseline_m": 0.08,
+  "focal_px": 2658.0,
+  "doffs_px": 0,
+  "rectify": false,
+  "gt_disparity": null,
+  "sgbm": {
+    "minDisparity": 64,
+    "numDisparities": 176,
+    "blockSize": 5,
+    "P1": 200,
+    "P2": 800,
+    "disp12MaxDiff": 1,
+    "preFilterCap": 63,
+    "uniquenessRatio": 10,
+    "speckleWindowSize": 100,
+    "speckleRange": 2,
+    "mode": "SGBM"
+  },
+  "points": [
+    {
+      "name": "영양제 병 (라벨 가운데)",
+      "u": 1300,
+      "v": 3000,
+      "z_true_m": 0.25
+    },
+    {
+      "name": "분홍 병 뚜껑 (흰색, 불투명)",
+      "u": 2040,
+      "v": 1920,
+      "z_true_m": 0.4
+    },
+    {
+      "name": "분홍 병 액체 부분 (투명)",
+      "u": 2050,
+      "v": 2700,
+      "z_true_m": 0.4
+    },
+    {
+      "name": "벽 W1 (분홍 병 위)",
+      "u": 2050,
+      "v": 1300,
+      "z_true_m": 0.55
+    },
+    {
+      "name": "벽 W2 (영양제 병 위)",
+      "u": 1400,
+      "v": 1500,
+      "z_true_m": 0.55
+    },
+    {
+      "name": "벽 W3 (오른쪽 위)",
+      "u": 2600,
+      "v": 600,
+      "z_true_m": 0.55
+    },
+    {
+      "name": "벽 W4 (오른쪽 아래)",
+      "u": 2700,
+      "v": 2100,
+      "z_true_m": 0.55
+    }
+  ],
+  "right_shift_y_px": 38
+}

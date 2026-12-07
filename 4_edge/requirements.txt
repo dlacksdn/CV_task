@@ -1,0 +1,6 @@
+# 실행 확인한 버전
+opencv-python-headless==5.1.0.95
+numpy==2.2.6
+scipy==1.15.3        # GT .mat 읽기, 1:1 매칭(maximum_bipartite_matching)
+scikit-image==0.25.2 # skeletonize (검출 결과 1픽셀 thinning)
+matplotlib==3.10.9

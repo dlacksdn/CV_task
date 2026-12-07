@@ -1,0 +1,34 @@
+{
+  "name": "temp_middlebury2014_piano",
+  "banner": "",
+  "left": "inputs/middlebury2014_piano/im0.png",
+  "right": "inputs/middlebury2014_piano/im1.png",
+  "scale": 0.25,
+  "baseline_m": 0.178089,
+  "focal_px": 2826.171,
+  "doffs_px": 123.77,
+  "rectify": false,
+  "gt_disparity": "inputs/middlebury2014_piano/disp0.pfm",
+  "sgbm": {
+    "minDisparity": 0,
+    "numDisparities": 64,
+    "blockSize": 5,
+    "P1": 200,
+    "P2": 800,
+    "disp12MaxDiff": 1,
+    "preFilterCap": 63,
+    "uniquenessRatio": 10,
+    "speckleWindowSize": 100,
+    "speckleRange": 2,
+    "mode": "SGBM"
+  },
+  "points": [
+    {"name": "guitar body", "u": 1860, "v": 1200, "z_true_m": null},
+    {"name": "wall right of guitar (textureless)", "u": 2080, "v": 600, "z_true_m": null},
+    {"name": "lamp shade", "u": 2540, "v": 440, "z_true_m": null},
+    {"name": "red lamp base", "u": 2480, "v": 820, "z_true_m": null},
+    {"name": "bench top", "u": 1200, "v": 1120, "z_true_m": null},
+    {"name": "piano front, next to left leg (boundary)", "u": 400, "v": 1280, "z_true_m": null},
+    {"name": "far wall/ceiling corner (textureless)", "u": 1440, "v": 360, "z_true_m": null}
+  ]
+}
